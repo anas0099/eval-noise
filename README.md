@@ -60,7 +60,7 @@ that spread is.
 ## Quickstart
 
 ```bash
-pip install git+https://github.com/anas0099/eval-noise
+pip install eval-noise
 
 evn summary jobs/2026-12-01__09-00-00          # one Harbor job
 evn summary jobs/                              # every job under a folder
