@@ -1,0 +1,13 @@
+task,agent,reward,trial,valid
+t1,alpha,1,1,
+t1,alpha,1,2,
+t1,beta,0,1,
+t1,beta,1,2,
+t2,alpha,0,1,
+t2,alpha,0,2,true
+t2,beta,0,1,
+t2,beta,,2,
+t3,alpha,1,1,
+t3,alpha,0,2,false
+t3,beta,1,1,
+t3,beta,1,2,

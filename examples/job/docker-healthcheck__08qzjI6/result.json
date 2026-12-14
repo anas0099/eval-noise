@@ -1,0 +1,128 @@
+{
+    "schema_version": 1,
+    "id": "6ce193c2-2eef-4279-b02e-3d8dccb1c51d",
+    "task_name": "docker-healthcheck",
+    "trial_name": "docker-healthcheck__08qzjI6",
+    "trial_uri": "file:///work/jobs/2026-12-01__09-00-00/docker-healthcheck__08qzjI6",
+    "task_id": {
+        "path": "/work/tasks/docker-healthcheck"
+    },
+    "source": null,
+    "task_checksum": "d5f932435d3b0656e96221df8567c33198ada31e5a7d4c2b9e1980c028e3d7f2",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/work/tasks/docker-healthcheck",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "docker-healthcheck__08qzjI6",
+        "trials_dir": "/work/jobs/2026-12-01__09-00-00",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "example/model-a",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "6513270e-269e-4d37-b2a7-4de452e6b438",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "model-a",
+            "provider": "example"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 57965,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 10812,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-01T09:13:27.096560Z",
+    "finished_at": "2026-12-01T09:20:56.583443Z",
+    "environment_setup": {
+        "started_at": "2026-12-01T09:13:27.096560Z",
+        "finished_at": "2026-12-01T09:13:58.694873Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-01T09:13:58.694873Z",
+        "finished_at": "2026-12-01T09:14:09.429314Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-01T09:14:09.429314Z",
+        "finished_at": "2026-12-01T09:20:43.523122Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-01T09:20:43.523122Z",
+        "finished_at": "2026-12-01T09:20:56.583443Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

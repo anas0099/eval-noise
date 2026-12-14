@@ -1,0 +1,76 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eval-noise"
+dynamic = ["version"]
+description = "Is agent A really better than agent B, or is the gap noise? Error bars, paired tests, flaky-task detection and power analysis for agent benchmark results."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Anas Ansari" }]
+keywords = ["benchmark", "evaluation", "agents", "statistics", "bootstrap", "pass-at-k", "harbor"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Software Development :: Testing",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+evn = "eval_noise.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/anas0099/eval-noise"
+Issues = "https://github.com/anas0099/eval-noise/issues"
+Changelog = "https://github.com/anas0099/eval-noise/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/eval_noise/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eval_noise"]
+
+[tool.hatch.build.targets.sdist]
+exclude = [".github", ".venv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = [".*", "fixtures", "build", "dist", "*.egg-info"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+extend-exclude = ["tests/fixtures", "examples/job"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "RUF", "PT", "ANN", "RET", "PTH"]
+ignore = [
+    "ANN401", # Any is fine for JSON-shaped data
+    "PTH123", # open() is clearer than Path.open() in a few call sites
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["eval_noise"]
+known-local-folder = ["helpers"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["ANN", "PT018"]

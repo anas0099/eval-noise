@@ -1,0 +1,126 @@
+{
+    "schema_version": 1,
+    "id": "415e9732-7acd-4f74-9b4a-8d0a515c8a27",
+    "task_name": "fix-permissions",
+    "trial_name": "fix-permissions__8AclJUG",
+    "trial_uri": "file:///work/jobs/legacy/fix-permissions__8AclJUG",
+    "task_id": {
+        "path": "/work/tasks/fix-permissions"
+    },
+    "source": null,
+    "task_checksum": "c96cdd951744d28d7c6a0ce5a3726ec478d4f7c97706a14f6f2aae7441536f4a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/work/tasks/fix-permissions",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "fix-permissions__8AclJUG",
+        "trials_dir": "/work/jobs/legacy",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "example/model-a",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "0d9e8f7a-6b5c-4d3e-8f2a-1b0c9d8e7f6a",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "model-a",
+            "provider": "example"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 276018,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 12716,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-02T10:29:57.430681Z",
+    "finished_at": "2026-12-02T10:43:04.831973Z",
+    "environment_setup": {
+        "started_at": "2026-12-02T10:29:57.430681Z",
+        "finished_at": "2026-12-02T10:30:20.419997Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-02T10:30:20.419997Z",
+        "finished_at": "2026-12-02T10:30:31.109840Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-02T10:30:31.109840Z",
+        "finished_at": "2026-12-02T10:42:49.467684Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-02T10:42:49.467684Z",
+        "finished_at": "2026-12-02T10:43:04.831973Z"
+    },
+    "step_results": null
+}

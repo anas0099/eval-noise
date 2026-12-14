@@ -1,0 +1,128 @@
+{
+    "schema_version": 1,
+    "id": "77bb3654-49a4-4222-aa6d-c402d0a3727d",
+    "task_name": "parse-logs",
+    "trial_name": "parse-logs__rBIA3fy",
+    "trial_uri": "file:///work/jobs/2026-12-02__10-00-00/parse-logs__rBIA3fy",
+    "task_id": {
+        "path": "/work/tasks/parse-logs"
+    },
+    "source": null,
+    "task_checksum": "4847df927073bef98da22ebb4ce13bd154e63a0493343235d5036c68685d218e",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "/work/tasks/parse-logs",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "parse-logs__rBIA3fy",
+        "trials_dir": "/work/jobs/2026-12-02__10-00-00",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "example/model-b",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "6f1c2b9e-1d3a-4c55-9a7e-0b8f3e2d4c11",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "model-b",
+            "provider": "example"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 112779,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 12675,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-02T10:10:55.115907Z",
+    "finished_at": "2026-12-02T10:17:17.799982Z",
+    "environment_setup": {
+        "started_at": "2026-12-02T10:10:55.115907Z",
+        "finished_at": "2026-12-02T10:11:19.312200Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-02T10:11:19.312200Z",
+        "finished_at": "2026-12-02T10:11:27.495381Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-02T10:11:27.495381Z",
+        "finished_at": "2026-12-02T10:16:56.981832Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-02T10:16:56.981832Z",
+        "finished_at": "2026-12-02T10:17:17.799982Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

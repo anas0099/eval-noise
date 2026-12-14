@@ -1,0 +1,13 @@
+{"task": "t1", "agent": "alpha", "reward": 1, "trial": 1}
+{"task": "t1", "agent": "alpha", "reward": 1, "trial": 2}
+{"task": "t1", "agent": "beta", "reward": 0, "trial": 1}
+{"task": "t1", "agent": "beta", "reward": 1, "trial": 2}
+{"task": "t2", "agent": "alpha", "reward": 0, "trial": 1}
+{"task": "t2", "agent": "alpha", "reward": 0, "trial": 2, "valid": true}
+
+{"task": "t2", "agent": "beta", "reward": 0, "trial": 1}
+{"task": "t2", "agent": "beta", "reward": null, "trial": 2}
+{"task": "t3", "agent": "alpha", "reward": 1.0, "trial": 1}
+{"task": "t3", "agent": "alpha", "reward": 0.0, "trial": 2, "valid": false}
+{"task": "t3", "agent": "beta", "reward": 1, "trial": 1}
+{"task": "t3", "agent": "beta", "reward": 1, "trial": 2}

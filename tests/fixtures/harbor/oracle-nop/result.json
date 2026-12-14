@@ -1,0 +1,84 @@
+{
+    "schema_version": 1,
+    "id": "2b7d4e60-8c1f-4f2a-b3d9-5e6a7c8d9e01",
+    "started_at": "2026-12-02T10:00:00.000005Z",
+    "updated_at": "2026-12-02T10:29:16.430681Z",
+    "finished_at": "2026-12-02T10:29:16.430681Z",
+    "n_total_trials": 19,
+    "stats": {
+        "n_completed_trials": 19,
+        "n_errored_trials": 3,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 11,
+                "n_errors": 3,
+                "metrics": [
+                    {
+                        "mean": 0.6363636363636364
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "fix-permissions__ilIbQT7",
+                            "fix-permissions__q9ui8OL",
+                            "fix-permissions__Q1aOpEd",
+                            "parse-logs__YoJ1rv3",
+                            "parse-logs__IUqiTVg",
+                            "merge-csv__tnIjMNp",
+                            "merge-csv__E6FhJHp"
+                        ],
+                        "0.0": [
+                            "parse-logs__mkOAjF5",
+                            "build-cache__ZPQk9Gg",
+                            "build-cache__5ssIswi",
+                            "build-cache__UHbluIj"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "VerifierTimeoutError": [
+                        "merge-csv__tqWQoku"
+                    ],
+                    "EnvironmentStartTimeoutError": [
+                        "dns-zone-check__ZDo3S6w",
+                        "dns-zone-check__rv1hur1"
+                    ]
+                }
+            },
+            "nop__adhoc": {
+                "n_trials": 5,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.2
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "fix-permissions__sKDOzzb",
+                            "parse-logs__nBwPvd7",
+                            "build-cache__1XZE24E",
+                            "dns-zone-check__DnMRkTt"
+                        ],
+                        "1.0": [
+                            "merge-csv__nYDGrNO"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}
